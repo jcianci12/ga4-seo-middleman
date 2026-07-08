@@ -1,0 +1,5 @@
+ga4_token.json
+client_secrets.json
+ga4_properties.json
+__pycache__/
+*.pyc
